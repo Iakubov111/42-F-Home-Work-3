@@ -1,0 +1,128 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.radius {
+    border-radius: 50%;
+    position: absolute;
+}
+
+.big {
+    width: 300px;
+    height: 300px;
+    background-color: orange;
+    margin: 100px;
+}
+
+.mini {
+    width: 150px;
+    height: 150px;
+    background-color: black;
+    margin: 170px;
+}
+
+.box-radius {
+    width: 500px;
+    height: 500px;
+    background-color: greenyellow;
+    margin: 100px auto;
+}
+
+.line {
+    border: 3px solid red;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.box-square {
+    margin: 100px auto;
+    border: 5px solid black;
+    width: 80%;
+    height: 700px;
+    background-color: greenyellow;
+    position: relative;
+}
+
+.square-mini {
+    border: 5px solid black;
+    width: 20%;
+    position: absolute;
+    left: 3%;
+}
+
+.red {
+    height: 30%;
+    background-color: red;
+    top: 3%;
+}
+
+.blue {
+    height: 400px;
+    background-color: blue;
+    bottom: 3%;
+}
+
+.square-big {
+    border: 5px solid black;
+    width: 70%;
+    position: absolute;
+    right: 5%;
+}
+
+.green {
+    height: 400px;
+    background-color: green;
+    top: 3%;
+}
+
+.yellow {
+    height: 30%;
+    background-color: yellow;
+    bottom: 3%;
+}
+
+.box-square2 {
+    width: 800px;
+    height: 800px;
+    background-color: aqua;
+    margin: 100px auto;
+}
+
+.square {
+    border: 3px solid white;
+    position: absolute;
+}
+
+.orange {
+    background-color: orange;
+    width: 600px;
+    height: 600px;
+    margin: 100px;
+    z-index: 1;
+}
+
+.green-yellow {
+    background-color: greenyellow;
+    width: 400px;
+    height: 400px;
+    margin: 200px;
+    z-index: 2;
+}
+
+.aqua {
+    background-color: aqua;
+    width: 200px;
+    height: 200px;
+    margin: 300px;
+    z-index: 3;
+}
+
+.pink {
+    background-color: pink;
+    width: 100px;
+    height: 100px;
+    margin: 350px;
+    z-index: 4;
+}
